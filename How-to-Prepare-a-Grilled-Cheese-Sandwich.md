@@ -4,7 +4,7 @@
 - [Task 1: Preparation](#task-1-preparation)
 - [Task 2: Assembly](#task-2-assembly)
 - [Task 3: Cooking](#task-3-cooking)
-- [Reference: Cheese Selection](#reference-cheese-selection)
+- [Reference: Cheese Selection and Melt Points](#reference-cheese-selection-and-melt-points)
 - [Summary](#summary)
 
 ---
