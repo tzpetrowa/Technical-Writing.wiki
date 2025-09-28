@@ -34,7 +34,7 @@ _**Diagram 1:** Core Components & Functional Principle of the Grilled Cheese San
 
 ## Task 1: Preparation
 
-**Objective:** Gather ingredients and tools to ensure a smooth workflow.
+**Objective:** Gather ingredients and tools to ensure a smooth cooking process.
 
 **Prerequisites:**
 - Ensure a clean cooking area.
