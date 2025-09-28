@@ -134,7 +134,9 @@ Using this simple guide, you can prepare a grilled cheese sandwich that is golde
 <img src="https://github.com/user-attachments/assets/0dcfb510-b8cf-4c99-9a89-925ec403f037" alt="grilled-cheese" width="600" />
 
 
+Need further assistance or have questions?
 
+Feel free to reach out at [tzpetrowa@gmal.com](mailto:tzpetrowa@gmal.com)
 
 
 
