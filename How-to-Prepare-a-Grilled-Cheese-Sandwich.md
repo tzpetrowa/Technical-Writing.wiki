@@ -95,11 +95,11 @@ _**Diagram 2:** Layer & Component Diagram (Sandwich Assembly)_
 - Skillet still at medium heat.
 
 **Steps:**
-1. Cook for 2–4 minutes on medium heat until the underside is golden brown.
-2. Using a spatula, carefully flip the sandwich to cook the other side for 2–4 minutes.
+1. Cook for 2-4 minutes on medium heat until the underside is golden brown.
+2. Using a spatula, carefully flip the sandwich to cook the other side for 2-4 minutes.
 3. Monitor cheese melt; reduce the heat if the bread browns too quickly before the cheese melts.
 4. Once both sides are golden and the cheese is fully melted, remove from the skillet.
-5. Allow to cool for 1–2 minutes before slicing (optional: diagonally for visual presentation).
+5. Allow to cool for 1-2 minutes before slicing (optional: diagonally for visual presentation).
 
 **Tips:**
 - Pressing lightly with the spatula can help improve the consistency of cheese melting.
