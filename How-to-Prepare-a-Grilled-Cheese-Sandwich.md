@@ -24,7 +24,11 @@ A grilled cheese sandwich is a simple, warm sandwich prepared by placing cheese 
 **Functional Principle:**  
 The combination of heat and fat (butter) allows the Maillard reaction to occur on the bread surface, creating a golden-brown crust while the cheese reaches a melting state, producing a cohesive, flavorful sandwich.
 
-**Diagram 1:** Core Components & Functional Principle of the Grilled Cheese Sandwich
+<img src="https://github.com/user-attachments/assets/ea7fa80e-3774-4219-8399-70972454eebc" alt="Workflow Diagram" width="600" />
+
+
+
+_**Diagram 1:** Core Components & Functional Principle of the Grilled Cheese Sandwich_
 
 ---
 
@@ -72,7 +76,11 @@ The combination of heat and fat (butter) allows the Maillard reaction to occur o
 - Using an even cheese layer prevents uneven melting.
 - Do not overfill, as excessive cheese may escape the sandwich during grilling.
 
-**Diagram 2:** Layer & Component Diagram (Sandwich Assembly)
+<img src="https://github.com/user-attachments/assets/eab7f5cd-d395-4b2d-a03e-97e3c627f78a" alt="Workflow Diagram (3)" width="600" />
+
+
+
+_**Diagram 2:** Layer & Component Diagram (Sandwich Assembly)_
 
 ---
 
@@ -96,7 +104,23 @@ The combination of heat and fat (butter) allows the Maillard reaction to occur o
 - Pressing lightly with the spatula can help improve the consistency of cheese melting.
 - Avoid excessive heat to prevent burning.
 
-**Table 1:** Grilled Cheese Cooking Timeline
+<img src="https://github.com/user-attachments/assets/6796f60c-b656-48a0-bb91-f7afcbed5e3c" alt="Workflow Diagram (4)" width="600" />
+
+
+
+_**Table 1:** Grilled Cheese Cooking Timeline_
+
+---
+
+## Summary
+Thanks to this simple method, you can prepare a grilled cheese sandwich that is golden, crispy, and filled with perfectly melted cheese. With just a few ingredients, minimal tools, and clear steps, this comfort food classic can be enjoyed by beginners and experienced cooks alike. Ideally, the end result should look like this:
+
+<img src="https://github.com/user-attachments/assets/0dcfb510-b8cf-4c99-9a89-925ec403f037" alt="grilled-cheese" width="600" />
+
+
+
+
+
 
 ---
 
