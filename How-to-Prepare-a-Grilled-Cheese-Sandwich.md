@@ -1,5 +1,5 @@
 ## Table of Contents
-- [Introduction](#introduction)
+- [Overview](#introduction)
 - [What is a Grilled Cheese Sandwich?](#what-is-a-grilled-cheese-sandwich)
 - [Task 1: Preparation](#task-1-preparation)
 - [Task 2: Assembly](#task-2-assembly)
@@ -8,7 +8,7 @@
 
 ---
 
-## Introduction
+## Overview
 This document provides step-by-step instructions for preparing a classic grilled cheese sandwich. The following guide is intended for an audience that includes individuals new to cooking as well as more experienced ones seeking a structured, task-oriented approach to a common culinary procedure.
 
 ---
