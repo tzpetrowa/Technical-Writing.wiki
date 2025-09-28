@@ -5,6 +5,7 @@
 - [Task 2: Assembly](#task-2-assembly)
 - [Task 3: Cooking](#task-3-cooking)
 - [Reference: Cheese Selection](#reference-cheese-selection)
+- [Summary](#summary)
 
 ---
 
@@ -109,19 +110,6 @@ _**Diagram 2:** Layer & Component Diagram (Sandwich Assembly)_
 
 
 _**Table 1:** Grilled Cheese Cooking Timeline_
-
----
-
-## Summary
-Thanks to this simple method, you can prepare a grilled cheese sandwich that is golden, crispy, and filled with perfectly melted cheese. With just a few ingredients, minimal tools, and clear steps, this comfort food classic can be enjoyed by beginners and experienced cooks alike. Ideally, the end result should look like this:
-
-<img src="https://github.com/user-attachments/assets/0dcfb510-b8cf-4c99-9a89-925ec403f037" alt="grilled-cheese" width="600" />
-
-
-
-
-
-
 ---
 
 ## Reference: Cheese Selection and Melt Points
@@ -136,3 +124,17 @@ Different cheeses melt at varying rates, which affects their texture and flavor.
 
 **Recommendation:**  
 Use cheeses with medium to high meltability for a uniform texture. Combining multiple types can enhance flavor and melt quality.
+
+---
+
+## Summary
+Using this simple guide, you can prepare a grilled cheese sandwich that is golden, crispy, and filled with perfectly melted cheese. With just a few ingredients, minimal tools, and clear steps, this comfort food classic can be enjoyed by beginners and experienced cooks alike. Ideally, the end result should look like this:
+
+<img src="https://github.com/user-attachments/assets/0dcfb510-b8cf-4c99-9a89-925ec403f037" alt="grilled-cheese" width="600" />
+
+
+
+
+
+
+
