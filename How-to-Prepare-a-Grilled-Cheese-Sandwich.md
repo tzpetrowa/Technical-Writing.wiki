@@ -110,6 +110,7 @@ _**Diagram 2:** Layer & Component Diagram (Sandwich Assembly)_
 
 
 _**Table 1:** Grilled Cheese Cooking Timeline_
+
 ---
 
 ## Reference: Cheese Selection and Melt Points
