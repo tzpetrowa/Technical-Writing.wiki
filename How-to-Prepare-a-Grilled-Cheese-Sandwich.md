@@ -1,5 +1,5 @@
 ## Table of Contents
-- [Overview](#introduction)
+- [Overview](#overview)
 - [What is a Grilled Cheese Sandwich?](#what-is-a-grilled-cheese-sandwich)
 - [Task 1: Preparation](#task-1-preparation)
 - [Task 2: Assembly](#task-2-assembly)
